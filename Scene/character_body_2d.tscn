@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://pqjpnvns6m7x"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1k7y7"]
+load_path = "res://.godot/imported/player_03.png-1318a25cd707a9d0dfc91f9cb2914dd9.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c6a1x"]
+size = Vector2(30, 34)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1937806722]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1720398530]
+position = Vector2(2.0000038, 1.0000038)
+scale = Vector2(0.3125, 0.3125)
+texture = SubResource("CompressedTexture2D_1k7y7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=497474161]
+position = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_c6a1x")
