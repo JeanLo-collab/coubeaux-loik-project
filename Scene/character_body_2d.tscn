@@ -9,6 +9,7 @@ load_path = "res://.godot/imported/player_03.png-1318a25cd707a9d0dfc91f9cb2914dd
 size = Vector2(30, 34)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1937806722]
+position = Vector2(575, 320)
 script = ExtResource("1_la1h0")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1720398530]
