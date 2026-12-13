@@ -4,16 +4,18 @@
 [ext_resource type="Texture2D" uid="uid://3oa58enjej6x" path="res://Assets/Sokoban/PNG/Retina/Environment/environment_10.png" id="2_jtm1g"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c6a1x"]
-size = Vector2(32.51109, 32.511086)
+size = Vector2(11.30821, 11.308206)
 
 [node name="Area2D" type="Area2D" unique_id=1532210312]
 position = Vector2(67, 58)
 script = ExtResource("1_vd486")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=418649609]
+position = Vector2(1, 4)
+scale = Vector2(0.3359375, 0.3359375)
 texture = ExtResource("2_jtm1g")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1379238635]
-position = Vector2(0.022370398, 4.716946)
+position = Vector2(1.007782, 5.2493706)
 rotation = 2.3250027
 shape = SubResource("RectangleShape2D_c6a1x")

@@ -13,4 +13,5 @@ func _process(delta: float) -> void:
 
 func _on_play_pressed() -> void:
 	print("PLAY")
-	get_tree().change_scene_to_file("res://Scene/character_body_2d.tscn")
+	get_tree().change_scene_to_file("res://Scene/main.tscn")
+	
