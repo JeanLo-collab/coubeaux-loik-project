@@ -1,10 +1,22 @@
 [gd_scene format=3 uid="uid://bdgmutdnmaayg"]
 
 [ext_resource type="PackedScene" uid="uid://pqjpnvns6m7x" path="res://Scene/character_body_2d.tscn" id="1_sblpm"]
-[ext_resource type="PackedScene" uid="uid://bwu73kovbyjg6" path="res://Scene/area_2d.tscn" id="2_r34rm"]
+[ext_resource type="PackedScene" uid="uid://bwu73kovbyjg6" path="res://Scene/GreenKey.tscn" id="2_r34rm"]
+[ext_resource type="PackedScene" uid="uid://dwcng1ca8xbuo" path="res://Scene/RedKey.tscn" id="3_r34rm"]
+[ext_resource type="PackedScene" uid="uid://daaae422sdyuo" path="res://Scene/blue_key.tscn" id="4_2wwxx"]
+[ext_resource type="PackedScene" uid="uid://bojg3so3jtget" path="res://Scene/BrownKey.tscn" id="5_3amdw"]
 
 [node name="Main" type="Node2D" unique_id=121543275]
 
 [node name="CharacterBody2D" parent="." unique_id=1937806722 instance=ExtResource("1_sblpm")]
 
-[node name="Area2D" parent="." unique_id=1532210312 instance=ExtResource("2_r34rm")]
+[node name="GreenKey" parent="." unique_id=1532210312 instance=ExtResource("2_r34rm")]
+
+[node name="RedKey" parent="." unique_id=331671737 instance=ExtResource("3_r34rm")]
+position = Vector2(920, 285)
+
+[node name="BlueKey" parent="." unique_id=304131304 instance=ExtResource("4_2wwxx")]
+position = Vector2(155, 293)
+
+[node name="BrownKey" parent="." unique_id=291851315 instance=ExtResource("5_3amdw")]
+position = Vector2(908, 463)

@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c6a1x"]
 size = Vector2(11.30821, 11.308206)
 
-[node name="Area2D" type="Area2D" unique_id=1532210312]
+[node name="GreenKey" type="Area2D" unique_id=1532210312]
 position = Vector2(67, 58)
 script = ExtResource("1_vd486")
 
