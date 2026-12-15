@@ -1,5 +1,8 @@
 extends Area2D
 
+#Define the name of the item in the inspector, useful for the inventory
+@export var item_name: String = "GreenKey" 
+
 # Link between the character and the func for recognize him 
 func _ready():
 	body_entered.connect(_on_area_2d_body_entered)
@@ -9,9 +12,13 @@ func _ready():
 func _process(delta: float) -> void:
 	pass
 
-#how to recognize the character when he met the item
+
+#how to recognize the character when he met the item 
 func _on_area_2d_body_entered(body: Node2D):
 	if body is CharacterBody2D: 
+		body.append("GreenKey")
 		print ("green")
-	
+		
+		
+		
 	

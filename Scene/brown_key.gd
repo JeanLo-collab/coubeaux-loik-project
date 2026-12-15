@@ -1,5 +1,7 @@
 extends Area2D
 
+#Define the name of the item in the inspector, useful for the inventory
+@export var item_name: String = "BrowKey" 
 
 # Link between the character and the func for recognize him 
 func _ready():
