@@ -15,4 +15,8 @@ func _process(delta: float) -> void:
 #how to recognize the character when he met the item
 func _on_area_2d_body_entered(body: Node2D):
 	if body is CharacterBody2D: 
-		print ("blue")
+		body.inventory.append("BlueKey")
+		print("object found :", item_name)
+		print ("inventory :", body.inventory) 
+		print ("number :", body.inventory.size()) 
+		queue_free()
