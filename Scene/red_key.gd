@@ -19,5 +19,6 @@ func _on_area_2d_body_entered(body: Node2D):
 		print("object found :", item_name)
 		print ("inventory :", body.inventory) 
 		print ("number :", body.inventory.size()) 
+		body.check_inventory()
 		queue_free()
 	

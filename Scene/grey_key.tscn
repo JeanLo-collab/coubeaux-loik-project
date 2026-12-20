@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://yfe6o7if4jlh"]
+
+[ext_resource type="Script" uid="uid://bubi7coi4nv6c" path="res://GreyKey.gd" id="1_ppok4"]
+[ext_resource type="Texture2D" uid="uid://c8icq2k1t3xsq" path="res://Assets/Sokoban/PNG/Retina/Environment/environment_14.png" id="2_x48vt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c6a1x"]
+size = Vector2(9.898121, 9.898121)
+
+[node name="GreyKey" type="Area2D" unique_id=1696271541]
+script = ExtResource("1_ppok4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1359383931]
+position = Vector2(19.750002, 19.750002)
+scale = Vector2(0.30078122, 0.30078122)
+texture = ExtResource("2_x48vt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=53377977]
+position = Vector2(20.000002, 21.000002)
+rotation = 0.8020533
+shape = SubResource("RectangleShape2D_c6a1x")

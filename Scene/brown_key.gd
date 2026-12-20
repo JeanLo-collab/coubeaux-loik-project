@@ -1,7 +1,7 @@
 extends Area2D
 
 #Define the name of the item in the inspector, useful for the inventory
-@export var item_name: String = "BrowKey" 
+@export var item_name: String = "BrownKey" 
 
 # Link between the character and the func for recognize him 
 func _ready():
@@ -19,4 +19,5 @@ func _on_area_2d_body_entered(body: Node2D):
 		print("object found :", item_name)
 		print ("inventory :", body.inventory) 
 		print ("number :", body.inventory.size()) 
+		body.check_inventory()
 		queue_free()
