@@ -7,6 +7,7 @@
 size = Vector2(9.898121, 9.898121)
 
 [node name="GreyKey" type="Area2D" unique_id=1696271541]
+visible = false
 script = ExtResource("1_ppok4")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1359383931]

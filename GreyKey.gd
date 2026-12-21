@@ -6,8 +6,14 @@ extends Area2D
 # Link between the character and the func for recognize him 
 func _ready():
 	body_entered.connect(_on_area_2d_body_entered)
+	monitoring = false 
 
+func secret_item():
+	monitoring = true 
+	visible = true 
 
+	
+	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass

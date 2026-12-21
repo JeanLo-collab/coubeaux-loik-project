@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bdgmutdnmaayg"]
 
+[ext_resource type="Script" uid="uid://d0j25via6u0gt" path="res://Scene/main.gd" id="1_ow1sv"]
 [ext_resource type="PackedScene" uid="uid://pqjpnvns6m7x" path="res://Scene/character_body_2d.tscn" id="1_sblpm"]
 [ext_resource type="PackedScene" uid="uid://bwu73kovbyjg6" path="res://Scene/GreenKey.tscn" id="2_r34rm"]
 [ext_resource type="PackedScene" uid="uid://dwcng1ca8xbuo" path="res://Scene/RedKey.tscn" id="3_r34rm"]
@@ -8,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://yfe6o7if4jlh" path="res://Scene/grey_key.tscn" id="6_1xcnr"]
 
 [node name="Main" type="Node2D" unique_id=121543275]
+script = ExtResource("1_ow1sv")
 
 [node name="CharacterBody2D" parent="." unique_id=1937806722 instance=ExtResource("1_sblpm")]
 
@@ -23,4 +25,4 @@ position = Vector2(155, 293)
 position = Vector2(908, 463)
 
 [node name="GreyKey" parent="." unique_id=1696271541 instance=ExtResource("6_1xcnr")]
-item_name = null
+position = Vector2(556, 539)
