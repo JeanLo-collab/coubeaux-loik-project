@@ -6,7 +6,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_c6a1x"]
 radius = 25.019993
 
-[node name="End cell" type="Area2D" unique_id=568485264]
+[node name="end cell" type="Area2D" unique_id=568485264]
 script = ExtResource("1_y56hb")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1363487852]

@@ -4,14 +4,22 @@ extends CharacterBody2D
 #creation of the inventory for the different key to pickup
 var inventory : Array[int] = []
 
+#var list enum to see if the keys is in the inventory
+var required_keys = [
+	Key_data.Key_Type.GREEN,
+	Key_data.Key_Type.RED,
+	Key_data.Key_Type.BLUE,
+	Key_data.Key_Type.BROWN,
+	Key_data.Key_Type.GREY
+]
 #Signal send to main to process the information and return it 
 signal four_keys_collected
 #Signal send for the end cell to check if we have all the keys
-signal Complete_level
+signal complete_level
 #Variable use for recognize if the four first keys were collected
 var keys_condition: bool = false 
 #Variable use for recognize if all of the keys were collected
-var all_key_found: bool = false 
+var all_key_found: bool = false
 
 func get_input():
 	var input_direction = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
@@ -31,8 +39,12 @@ func check_inventory():
 			four_keys_collected.emit()
 
 func check_all_keys_found():
-	for key in Key_data.Key_Type:
-		break
-		not all_key_found
-		all_key_found = true
-		Complete_level.emit() 
+	all_key_found = true
+	for key in required_keys:
+			if not inventory.has(key):
+				print("Take_all_the_keys")
+				all_key_found = false
+				break
+				
+	if  all_key_found == true:
+		complete_level.emit()

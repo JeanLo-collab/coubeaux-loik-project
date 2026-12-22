@@ -27,4 +27,17 @@ grow_vertical = 2
 theme_override_font_sizes/font_size = 30
 text = "PLAY"
 
+[node name="Take_all_the_keys" type="Label" parent="." unique_id=1111670447]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -64.0
+offset_top = 68.0
+offset_right = 64.0
+offset_bottom = 91.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 30
+text = "Take all the keys"
+
 [connection signal="pressed" from="Button" to="." method="_on_play_pressed"]
