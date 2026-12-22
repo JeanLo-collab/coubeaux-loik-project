@@ -6,10 +6,7 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	character.all_keys_collected.connect(grey_key.secret_item)
-
-	
-
+	character.four_keys_collected.connect(grey_key.secret_item)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

@@ -20,7 +20,7 @@ func _process(delta: float) -> void:
 
 func _on_area_2d_body_entered(body: Node2D):
 	if body is CharacterBody2D: 
-		body.inventory.append("GreyKey")
+		body.inventory.append(Key_data.Key_Type.GREY)
 		print("object found :", item_name)
 		print ("inventory :", body.inventory) 
 		print ("number :", body.inventory.size()) 

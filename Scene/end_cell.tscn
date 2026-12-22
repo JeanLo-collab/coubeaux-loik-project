@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cgls37txjmej"]
+
+[ext_resource type="Script" uid="uid://dkuwpayu3u6wu" path="res://end_cell.gd" id="1_y56hb"]
+[ext_resource type="Texture2D" uid="uid://dkn5r5dyq2qc3" path="res://Assets/Donjon/PNG/Default (64px)/tiles_decorative.png" id="2_meeon"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_c6a1x"]
+radius = 25.019993
+
+[node name="End cell" type="Area2D" unique_id=568485264]
+script = ExtResource("1_y56hb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1363487852]
+texture = ExtResource("2_meeon")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1163691695]
+shape = SubResource("CircleShape2D_c6a1x")

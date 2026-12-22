@@ -7,11 +7,10 @@
 [ext_resource type="PackedScene" uid="uid://daaae422sdyuo" path="res://Scene/BlueKey.tscn" id="4_2wwxx"]
 [ext_resource type="PackedScene" uid="uid://bojg3so3jtget" path="res://Scene/BrownKey.tscn" id="5_3amdw"]
 [ext_resource type="PackedScene" uid="uid://yfe6o7if4jlh" path="res://Scene/grey_key.tscn" id="6_1xcnr"]
+[ext_resource type="PackedScene" uid="uid://cgls37txjmej" path="res://Scene/end_cell.tscn" id="8_75buv"]
 
 [node name="Main" type="Node2D" unique_id=121543275]
 script = ExtResource("1_ow1sv")
-
-[node name="CharacterBody2D" parent="." unique_id=1937806722 instance=ExtResource("1_sblpm")]
 
 [node name="GreenKey" parent="." unique_id=1532210312 instance=ExtResource("2_r34rm")]
 
@@ -26,3 +25,8 @@ position = Vector2(908, 463)
 
 [node name="GreyKey" parent="." unique_id=1696271541 instance=ExtResource("6_1xcnr")]
 position = Vector2(556, 539)
+
+[node name="End cell" parent="." unique_id=568485264 instance=ExtResource("8_75buv")]
+position = Vector2(582, 602)
+
+[node name="CharacterBody2D" parent="." unique_id=1937806722 instance=ExtResource("1_sblpm")]

@@ -15,7 +15,7 @@ func _process(delta: float) -> void:
 #how to recognize the character when he met the item
 func _on_area_2d_body_entered(body: Node2D):
 	if body is CharacterBody2D: 
-		body.inventory.append("RedKey")
+		body.inventory.append(Key_data.Key_Type.RED)
 		print("object found :", item_name)
 		print ("inventory :", body.inventory) 
 		print ("number :", body.inventory.size()) 
