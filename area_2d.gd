@@ -2,7 +2,10 @@ extends Area2D
 
 #Define the name of the item in the inspector, useful for the inventory
 @export var item_name: String = "GreenKey" 
-@export var speed = 150
+#Define the speed of the area2D
+@export var speed = 250
+#Define the direction of the movement
+@export var direction = Vector2(1,0)
 # Link between the character and the func for recognize him 
 func _ready():
 	body_entered.connect(_on_area_2d_body_entered)
@@ -10,7 +13,12 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	position += speed * direction * delta
+	if position.x >= 800:
+		direction *= -1
+	if position.x <=100:
+		direction *= -1
+		
 
 
 #how to recognize the character when he met the item 
